@@ -1,0 +1,94 @@
+TDAF4 000:012.184   SEGGER J-Link V8.88 Log File
+TDAF4 000:012.290   DLL Compiled: Nov 19 2025 12:57:46
+TDAF4 000:012.296   Logging started @ 2026-06-16 09:32
+TDAF4 000:012.302   Process: D:\Keil5\UV4\UV4.exe
+TDAF4 000:012.312 - 12.307ms 
+TDAF4 000:012.323 JLINK_SetWarnOutHandler(...)
+TDAF4 000:012.330 - 0.008ms 
+TDAF4 000:012.338 JLINK_OpenEx(...)
+TDAF4 000:017.056   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+TDAF4 000:018.384   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+TDAF4 000:018.495   Decompressing FW timestamp took 81 us
+TDAF4 000:026.248   Hardware: V9.40
+TDAF4 000:026.263   S/N: 69406567
+TDAF4 000:026.271   OEM: SEGGER
+TDAF4 000:026.279   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+TDAF4 000:027.511   Bootloader: (FW returned invalid version)
+TDAF4 000:028.922   TELNET listener socket opened on port 19021
+TDAF4 000:028.985   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+TDAF4 000:029.117   WEBSRV Webserver running on local port 19080
+TDAF4 000:029.227   Looking for J-Link GUI Server exe at: D:\Keil5\ARM\Segger\JLinkGUIServer.exe
+TDAF4 000:029.299   Looking for J-Link GUI Server exe at: D:\\JLink_V888\JLinkGUIServer.exe
+TDAF4 000:029.325   Forking J-Link GUI Server: D:\\JLink_V888\JLinkGUIServer.exe
+TDAF4 000:052.151   J-Link GUI Server info: "J-Link GUI server V8.88 "
+TDAF4 000:054.777 - 42.432ms returns "O.K."
+TDAF4 000:054.804 JLINK_GetEmuCaps()
+TDAF4 000:054.813 - 0.006ms returns 0xB9FF7BBF
+TDAF4 000:054.822 JLINK_TIF_GetAvailable(...)
+TDAF4 000:055.243 - 0.422ms 
+TDAF4 000:055.258 JLINK_SetErrorOutHandler(...)
+TDAF4 000:055.264 - 0.006ms 
+TDAF4 000:055.287 JLINK_ExecCommand("ProjectFile = "D:\Keil_Project_Trae_CN\R1_New\R1_Wheel_One_Four\MDK-ARM\JLinkSettings.ini"", ...). 
+TDAF4 000:065.558   Ref file found at: D:\Keil5\ARM\Segger\JLinkDevices.ref
+TDAF4 000:065.671   REF file references invalid XML file: D:\JLink_V888\JLinkDevices.xml
+TDAF4 000:066.702 - 11.417ms returns 0x00
+TDAF4 000:066.747 JLINK_ExecCommand("Device = STM32F407VETx", ...). 
+TDAF4 000:068.092   Device "STM32F407VE" selected.
+TDAF4 000:068.325 - 1.568ms returns 0x00
+TDAF4 000:068.338 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+TDAF4 000:068.351   ERROR: Unknown command
+TDAF4 000:068.360 - 0.013ms returns 0x01
+TDAF4 000:068.369 JLINK_GetHardwareVersion()
+TDAF4 000:068.375 - 0.006ms returns 94000
+TDAF4 000:068.382 JLINK_GetDLLVersion()
+TDAF4 000:068.388 - 0.006ms returns 88800
+TDAF4 000:068.396 JLINK_GetOEMString(...)
+TDAF4 000:068.404 JLINK_GetFirmwareString(...)
+TDAF4 000:068.410 - 0.005ms 
+TDAF4 000:068.435 JLINK_GetDLLVersion()
+TDAF4 000:068.441 - 0.006ms returns 88800
+TDAF4 000:068.449 JLINK_GetCompileDateTime()
+TDAF4 000:068.454 - 0.005ms 
+TDAF4 000:068.466 JLINK_GetFirmwareString(...)
+TDAF4 000:068.472 - 0.005ms 
+TDAF4 000:068.482 JLINK_GetHardwareVersion()
+TDAF4 000:068.488 - 0.005ms returns 94000
+TDAF4 000:068.499 JLINK_GetSN()
+TDAF4 000:068.505 - 0.005ms returns 69406567
+TDAF4 000:068.515 JLINK_GetOEMString(...)
+TDAF4 000:068.532 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+TDAF4 000:069.944 - 1.413ms returns 0x00
+TDAF4 000:069.971 JLINK_HasError()
+TDAF4 000:069.989 JLINK_SetSpeed(5000)
+TDAF4 000:070.310 - 0.322ms 
+TDAF4 000:070.327 JLINK_GetId()
+TDAF4 000:070.834   InitTarget() start
+TDAF4 000:070.849    J-Link Script File: Executing InitTarget()
+TDAF4 000:071.263   SWD selected. Executing JTAG -> SWD switching sequence.
+TDAF4 000:156.662   Error: Failed to initialize DAP.
+TDAF4 000:156.755   Can not attach to CPU. Trying connect under reset.
+TDAF4 000:207.658   SWD selected. Executing JTAG -> SWD switching sequence.
+TDAF4 000:293.501   Error: Failed to initialize DAP.
+TDAF4 000:293.523   Connecting to CPU via connect under reset failed.
+TDAF4 000:343.923   
+  ***** Error: 
+TDAF4 000:343.961   J-Link script file function InitTarget() returned with error code -1
+TDAF4 000:344.011   InitTarget() end - Took 273ms
+TDAF4 000:344.057   Connect failed. Resetting via Reset pin and trying again.
+TDAF4 000:405.745   InitTarget() start
+TDAF4 000:405.767    J-Link Script File: Executing InitTarget()
+TDAF4 000:406.318   SWD selected. Executing JTAG -> SWD switching sequence.
+TDAF4 000:492.550   Error: Failed to initialize DAP.
+TDAF4 000:492.605   Can not attach to CPU. Trying connect under reset.
+TDAF4 000:543.778   SWD selected. Executing JTAG -> SWD switching sequence.
+TDAF4 000:630.032   Error: Failed to initialize DAP.
+TDAF4 000:630.052   Connecting to CPU via connect under reset failed.
+TDAF4 000:681.331   
+  ***** Error: 
+TDAF4 000:681.347   J-Link script file function InitTarget() returned with error code -1
+TDAF4 000:681.396   InitTarget() end - Took 275ms
+TDAF4 000:681.419 - 611.091ms returns 0x00000000
+TDAF4 003:241.649 JLINK_Close()
+TDAF4 003:248.539 - 6.889ms
+TDAF4 003:248.554   
+TDAF4 003:248.560   Closed
